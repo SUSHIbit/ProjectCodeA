@@ -45,3 +45,7 @@ app.*.map.json
 
 # Environment variables
 .env
+
+# Project documentation
+claude.md
+CLAUDE.md
